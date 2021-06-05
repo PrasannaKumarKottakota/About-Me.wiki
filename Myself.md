@@ -1,8 +1,6 @@
 Hello!
 
-My self PRASANNA KUMAR
-
-Currently working as Project Engineering in 5G Testbed Project at IISc Bangalore under the supervision of Prof. Chandhra R Murthi. I have pursued Integrated M.Tech with a specialization in Information & Communication Technology from Central University of Karnataka (CUK), Gulbarga, I have done my post graduation thesis from Dept. of EE, IIT Hyderabad, under the guidance of  Prof. Md. Zafar Ali Khan.
+I am Currently working as Project Engineering in 5G Testbed Project at IISc Bangalore under the supervision of Prof. Chandhra R Murthi. I have pursued Integrated M.Tech with a specialization in Information & Communication Technology from Central University of Karnataka (CUK), Gulbarga, I have done my post graduation thesis from Dept. of EE, IIT Hyderabad, under the guidance of  Prof. Md. Zafar Ali Khan.
 
 By working under the guidance of Prof. Zafar, a love towards  Signal Processing in Communication Engineering has developed, which made me good at Matrix Analysis & Linear Algebra, Probability Random Variable & Processes, Digital Communication, Wireless Communication. 
 
